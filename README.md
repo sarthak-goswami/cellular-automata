@@ -59,9 +59,8 @@ python main.py
 | ------------ | --------------------------------- |
 | Toggle Cell  | Left Mouse Click                  |
 | Play / Pause | Space Bar                         |
-| Clear Grid   | C *(or your assigned key/button)* |
+| Clear Grid   | C                                 |
 
-> Replace the control above if you use a different key for clearing the grid.
 
 ## Project Structure
 
