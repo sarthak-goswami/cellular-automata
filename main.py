@@ -1,14 +1,12 @@
 import pygame
 from pygame.locals import *
 
-
 pygame.init()
-
 
 window = pygame.display.set_mode((600, 600))
 
 clock = pygame.time.Clock()
-# array of cells
+
 size_of_cell = 20
 array_size = int(600/size_of_cell)
 
@@ -17,7 +15,7 @@ nb_grid = [[0 for _ in range (array_size)] for _ in range (array_size)]
 
 
 running = True 
-paused = False 
+paused = False
 while running:
   loop = 0
   for event in pygame.event.get():
